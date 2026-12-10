@@ -1,0 +1,5 @@
+{
+  "item.carryon_glove.carryon_glove": "CarryOn Glove",
+  "item.carryon_glove.carryon_glove.tooltip.held": "Hold in your main hand and right-click with your offhand empty.",
+  "item.carryon_glove.carryon_glove.tooltip.equipped": "In the Curios hands slot, sneak and right-click with empty hands."
+}

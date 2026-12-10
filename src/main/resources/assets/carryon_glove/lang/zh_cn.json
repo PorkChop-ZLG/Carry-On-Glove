@@ -1,0 +1,5 @@
+{
+  "item.carryon_glove.carryon_glove": "搬运手套",
+  "item.carryon_glove.carryon_glove.tooltip.held": "主手持握且副手为空时，右键搬运。",
+  "item.carryon_glove.carryon_glove.tooltip.equipped": "佩戴在 Curios 手套栏时，双手空置并潜行右键搬运。"
+}
