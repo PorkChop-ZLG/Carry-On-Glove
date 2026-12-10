@@ -28,7 +28,8 @@ side="BOTH"
 [[dependencies.${mod_id}]]
 modId="carryon"
 type="required"
-versionRange="[2.2.6,)"
+# Carry On 2.2.2.11 declares 2.2.2 as its mod version.
+versionRange="[2.2.2,)"
 ordering="AFTER"
 side="BOTH"
 

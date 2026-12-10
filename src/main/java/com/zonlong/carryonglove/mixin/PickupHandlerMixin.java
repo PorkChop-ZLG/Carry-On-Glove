@@ -15,14 +15,20 @@ import tschipp.carryon.common.carry.PickupHandler;
 
 @Mixin(value = PickupHandler.class, remap = false)
 abstract class PickupHandlerMixin {
-    @ModifyExpressionValue(method = "canCarryGeneral(Lnet/minecraft/server/level/ServerPlayer;)Z",
+    // Older Carry On builds check distance inside canCarryGeneral and take the pickup location.
+    private static final String WITH_PICKUP_LOCATION =
+            "canCarryGeneral(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/phys/Vec3;)Z";
+    private static final String WITHOUT_PICKUP_LOCATION =
+            "canCarryGeneral(Lnet/minecraft/server/level/ServerPlayer;)Z";
+
+    @ModifyExpressionValue(method = {WITH_PICKUP_LOCATION, WITHOUT_PICKUP_LOCATION},
             at = @At(value = "INVOKE", target = "Lnet/minecraft/world/item/ItemStack;isEmpty()Z", ordinal = 0))
     private static boolean allowGloveInMainHand(boolean originalEmpty, @Local(argsOnly = true) ServerPlayer player) {
         return GloveCarryRules.mainHandEmptyCheck(originalEmpty,
                 player.getMainHandItem().is(ModItems.CARRYON_GLOVE.get()));
     }
 
-    @ModifyExpressionValue(method = "canCarryGeneral(Lnet/minecraft/server/level/ServerPlayer;)Z",
+    @ModifyExpressionValue(method = {WITH_PICKUP_LOCATION, WITHOUT_PICKUP_LOCATION},
             at = @At(value = "INVOKE", target = "Ltschipp/carryon/common/carry/CarryOnData;isKeyPressed()Z"))
     private static boolean allowGlovePickup(boolean originalKeyPressed, @Local(argsOnly = true) ServerPlayer player) {
         ItemStack mainHand = player.getMainHandItem();

@@ -11,6 +11,7 @@ public final class CarryOnGloveConfig {
         DISABLE_VANILLA_CARRY = builder
                 .comment("When true, picking up blocks and entities requires a held or equipped CarryOn Glove.",
                         "When false, Carry On's original pickup controls also work without a glove.")
+                .translation("carryon_glove.configuration.disableVanillaCarry")
                 .define("disableVanillaCarry", true);
         SPEC = builder.build();
     }

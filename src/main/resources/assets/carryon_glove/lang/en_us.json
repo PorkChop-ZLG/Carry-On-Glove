@@ -1,5 +1,10 @@
 {
   "item.carryon_glove.carryon_glove": "CarryOn Glove",
   "item.carryon_glove.carryon_glove.tooltip.held": "Hold in your main hand and right-click with your offhand empty.",
-  "item.carryon_glove.carryon_glove.tooltip.equipped": "In the Curios hands slot, sneak and right-click with empty hands."
+  "item.carryon_glove.carryon_glove.tooltip.equipped": "In the Curios hands slot, sneak and right-click with empty hands.",
+  "carryon_glove.configuration.title": "CarryOn Glove Settings",
+  "carryon_glove.configuration.section.carryon.glove.common.toml": "Common",
+  "carryon_glove.configuration.section.carryon.glove.common.toml.title": "CarryOn Glove Common Settings",
+  "carryon_glove.configuration.disableVanillaCarry": "Disable carrying without a glove",
+  "carryon_glove.configuration.disableVanillaCarry.tooltip": "When enabled, picking up requires a held or equipped CarryOn Glove. Turn this off to also allow Carry On's original pickup controls."
 }

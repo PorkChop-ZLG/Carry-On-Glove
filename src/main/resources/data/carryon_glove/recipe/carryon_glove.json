@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "C C",
+    "L L",
+    "S S"
+  ],
+  "key": {
+    "C": { "item": "minecraft:clay_ball" },
+    "L": { "item": "minecraft:leather" },
+    "S": { "item": "minecraft:string" }
+  },
+  "result": {
+    "id": "carryon_glove:carryon_glove",
+    "count": 1
+  }
+}

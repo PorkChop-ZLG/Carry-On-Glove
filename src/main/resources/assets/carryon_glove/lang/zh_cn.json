@@ -1,5 +1,10 @@
 {
   "item.carryon_glove.carryon_glove": "搬运手套",
   "item.carryon_glove.carryon_glove.tooltip.held": "主手持握且副手为空时，右键搬运。",
-  "item.carryon_glove.carryon_glove.tooltip.equipped": "佩戴在 Curios 手套栏时，双手空置并潜行右键搬运。"
+  "item.carryon_glove.carryon_glove.tooltip.equipped": "佩戴在 Curios 手套栏时，双手空置并潜行右键搬运。",
+  "carryon_glove.configuration.title": "搬运手套设置",
+  "carryon_glove.configuration.section.carryon.glove.common.toml": "通用",
+  "carryon_glove.configuration.section.carryon.glove.common.toml.title": "搬运手套通用设置",
+  "carryon_glove.configuration.disableVanillaCarry": "禁用无手套搬运",
+  "carryon_glove.configuration.disableVanillaCarry.tooltip": "开启后，需手持或佩戴搬运手套才能搬运。关闭后，也可以用 Carry On 原有方式搬运。"
 }
