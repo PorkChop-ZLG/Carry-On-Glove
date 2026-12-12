@@ -52,6 +52,9 @@ test {
 }
 
 tasks.withType(ProcessResources).configureEach {
+    from(files('LICENSE', 'COPYING', 'TEMPLATE_LICENSE.txt')) {
+        into 'META-INF'
+    }
     def properties = [
         minecraft_version_range: minecraft_version_range,
         neo_version: neo_version,
