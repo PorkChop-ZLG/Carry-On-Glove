@@ -24,8 +24,10 @@
 
 ## 安装
 
-Minecraft 1.21.1 · NeoForge 21.1.236 或更高版本 · Carry On 2.2.2.11 起。Curios 9.x 可选。多人游戏请在客户端和服务端都安装搬运手套与 Carry On。
+Minecraft 1.21.1 · NeoForge 21.1.236 或更高版本 · Carry On 2.2.2.11 起。Curios 9.x 可选。
 
-项目采用 [GNU LGPLv3](LICENSE)，另附 [GNU GPLv3 正文](COPYING)。
+多人游戏请在客户端和服务端都安装搬运手套与 Carry On。
 
-CurseForge 模组介绍 · [英文发布版](docs/CurseForge.md) · [中文参考版](docs/CurseForge.zh-CN.md)
+### CurseForge 模组介绍
+
+[英文发布版](docs/CurseForge.md) · [中文参考版](docs/CurseForge.zh-CN.md)
