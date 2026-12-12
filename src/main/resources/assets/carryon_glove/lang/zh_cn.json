@@ -2,7 +2,7 @@
   "item.carryon_glove.carryon_glove": "搬运手套",
   "item.carryon_glove.carryon_glove.tooltip.held": "主手佩戴手套，且副手为空时，右键搬运实体和方块。",
   "item.carryon_glove.carryon_glove.tooltip.hands": "装备在手饰时：",
-  "item.carryon_glove.carryon_glove.tooltip.equipped": "空手潜行+右键搬运实体和方块",
+  "item.carryon_glove.carryon_glove.tooltip.equipped": "空手潜行右键搬运",
   "carryon_glove.configuration.title": "搬运手套设置",
   "carryon_glove.configuration.section.carryon.glove.common.toml": "通用",
   "carryon_glove.configuration.section.carryon.glove.common.toml.title": "搬运手套通用设置",

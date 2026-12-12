@@ -12,15 +12,27 @@
   "elements": [
     {
       "name": "glove",
-      "from": [6, 2, 6],
-      "to": [10, 14, 10],
+      "from": [5.68, 9.68, 5.68],
+      "to": [10.32, 14.32, 10.32],
       "faces": {
-        "west":  {"uv": [0, 4, 4, 16], "texture": "#leather"},
-        "north": {"uv": [4, 4, 8, 16], "texture": "#leather"},
-        "east":  {"uv": [8, 4, 12, 16], "texture": "#leather"},
-        "south": {"uv": [12, 4, 16, 16], "texture": "#leather"},
-        "up":    {"uv": [8, 0, 12, 4], "texture": "#leather"},
-        "down":  {"uv": [4, 0, 8, 4], "texture": "#leather"}
+        "west":  {"uv": [4, 8, 0, 4], "texture": "#leather"},
+        "north": {"uv": [8, 8, 4, 4], "texture": "#leather"},
+        "east":  {"uv": [12, 8, 8, 4], "texture": "#leather"},
+        "south": {"uv": [16, 8, 12, 4], "texture": "#leather"},
+        "up":    {"uv": [8, 4, 12, 0], "texture": "#leather"}
+      }
+    },
+    {
+      "name": "cuff",
+      "from": [5.48, 6.2, 5.48],
+      "to": [10.52, 10.6, 10.52],
+      "faces": {
+        "west":  {"uv": [4, 16, 0, 12], "texture": "#leather"},
+        "north": {"uv": [8, 16, 4, 12], "texture": "#leather"},
+        "east":  {"uv": [12, 16, 8, 12], "texture": "#leather"},
+        "south": {"uv": [16, 16, 12, 12], "texture": "#leather"},
+        "up":    {"uv": [8, 12, 12, 8], "texture": "#leather"},
+        "down":  {"uv": [4, 8, 8, 12], "texture": "#leather"}
       }
     }
   ]

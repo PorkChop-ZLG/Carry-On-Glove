@@ -9,7 +9,7 @@ public final class CarryOnGloveConfig {
     static {
         ModConfigSpec.Builder builder = new ModConfigSpec.Builder();
         DISABLE_VANILLA_CARRY = builder
-                .comment("When true, picking up blocks and entities requires a held or equipped CarryOn Glove.",
+                .comment("When true, picking up blocks and entities requires a held or equipped Carry On Glove.",
                         "When false, Carry On's original pickup controls also work without a glove.")
                 .translation("carryon_glove.configuration.disableVanillaCarry")
                 .define("disableVanillaCarry", true);

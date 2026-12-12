@@ -22,9 +22,9 @@
 
 ## 第一人称模型
 
-使用[静态右手模型](../../src/main/resources/assets/carryon_glove/models/item/gloved_hand.json)，默认从屏幕右下角伸出。整条右臂由一个 4×12×4 的长方体组成，所有面覆盖皮革，腕口和缝线直接画在贴图上。
+使用[静态右手模型](../../src/main/resources/assets/carryon_glove/models/item/gloved_hand.json)，默认从屏幕右下角伸出。手掌和腕口按[第三人称标准手套](../../src/main/java/com/zonlong/carryonglove/client/GloveLayer.java)分别建模。手掌宽 4.64 像素，腕口宽 5.04 像素、高 4.4 像素，每侧比手掌突出 0.2 像素。凸起的翻边位于靠近玩家的开口末端，翻边后没有前臂模型。
 
-- 以原版 1.21.1 的标准右臂为基准，将空手静止时的手臂位置和旋转换算成物品显示变换，保留原版模型尺寸。用[绘图工具](../../tools/DrawGloves.java)复用第三人称标准手套的掌部和腕口像素，向上延伸皮革，全程不露出皮肤或衣袖。
+- 沿用原版空手的静止角度，第一人称腕口向身体方向加长 2.2 像素，静止时延伸到画面底边外。用[绘图工具](../../tools/DrawGloves.java)在第三人称标准手套贴图的翻边后补两行皮革，保持缝线比例，挥动时也不露出皮肤或衣袖。
 - 仅定义右手模型。左手惯用设置下由游戏镜像同一模型，始终只显示一只。保留原版物品切换和挥动效果，无独立手臂动画。
 - 复用[主手判定](../../src/main/java/com/zonlong/carryonglove/client/CarryOnGloveClient.java)和[手持模型](../../src/main/resources/assets/carryon_glove/models/item/carryon_glove_held.json)。为 `firstperson_righthand`、`firstperson_lefthand` 引用同一份立体模型，保留两个第三人称空模型及普通图标回退。
 - 搬运期间继续使用 [Carry On 的第一人称处理](../../../开源模组参考文件/CarryOn/NeoForge/src/main/java/tschipp/carryon/events/ClientEvents.java#L48)。本模组不拦截手部渲染，不强制覆盖其他模组自定义的第一人称视角。
