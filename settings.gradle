@@ -10,3 +10,19 @@ plugins {
 }
 
 rootProject.name = 'CarryOn-Glove'
+
+// IDEA runs ideBeforeRun and BootstrapLauncher in separate Gradle invocations.
+// Avoid NeoGradle rechecking Mojang downloads on each warm launch.
+def start = gradle.startParameter
+def launchTasks = ['ideBeforeRun', 'cpw.mods.bootstraplauncher.BootstrapLauncher.main()', 'runClient']
+if (!start.refreshDependencies && start.taskNames && start.taskNames.every { it.tokenize(':').last() in launchTasks }) {
+    def version = providers.gradleProperty('minecraft_version').get()
+    def shared = new File(gradle.gradleUserHomeDir, 'caches/minecraft')
+    def local = file(".gradle/caches/minecraft/versions/${version}")
+    if (['launcher_metadata.json', "versions/${version}/metadata.json", 'assets/indexes/asset-index.json']
+            .every { new File(shared, it).length() > 0 } &&
+            ['metadata.json', 'client.jar', 'server.jar', 'client.txt'].every { new File(local, it).length() > 0 }) {
+        start.offline = true
+        logger.lifecycle('Using cached Minecraft files for launch (use --refresh-dependencies to update).')
+    }
+}

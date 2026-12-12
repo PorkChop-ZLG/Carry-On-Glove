@@ -74,7 +74,7 @@
 | 相对于 `src/main/resources/` 的路径 | 职责 |
 | --- | --- |
 | `data/neoforge/loot_modifiers/global_loot_modifiers.json` | 设置 `replace=false`，追加本模组修改器标识。 |
-| `data/carryon_glove/loot_modifiers/cat_morning_gift.json` | 使用 `neoforge:add_table`，用 `neoforge:loot_table_id` 精确限定原表，配合 `minecraft:random_chance` 判定一次 0.05。 |
+| `data/carryon_glove/loot_modifiers/cat_morning_gift.json` | 使用 `neoforge:add_table`，用 `neoforge:loot_table_id` 精确限定原表，配合 `minecraft:random_chance` 判定一次 0.5。 |
 | `data/carryon_glove/loot_table/gameplay/cat_glove_bonus.json` | 独立子表，类型为 `minecraft:gift`，固定生成一副手套。子表不再判概率，也不引用原表。 |
 
 不覆盖原版表，不改其他礼物权重，不监听玩家起床，不增加配置项。整合包可通过数据包调整概率。原有黏土球、皮革、线的合成配方和单件堆叠上限保持不变。
@@ -84,5 +84,5 @@
 - **图标**　在浅色背包和深色快捷栏以原尺寸查看，能区分两只手、两个腕口和前后关系。重复运行绘制工具得到相同像素，背景透明，尺寸严格为 16×16。
 - **动作**　检查标准臂、纤细臂、左右惯用手、开启皮肤外套层、穿戴胸甲、挥手、潜行和行走。手套跟手，无明显闪烁、悬空和重复图标。第一人称不添加自定义手臂。
 - **状态**　本机和另一名玩家分别观察选中、搬起箱子、放下、搬起生物、放下、切换物品的全过程。核对副手物品、盔甲架、展示框和掉落物。Curios 单独佩戴能按原规则搬运，外观不变。
-- **礼物**　用临时测试数据包分别将条件调到 0 和 1，验证原表结果保留、额外手套为零或一副、其他表不受影响。恢复 0.05 后重复抽取原表检查比例，并在游戏里验证驯服猫咪陪睡送礼。直接抽表只能验证 5% 这一层。
+- **礼物**　用临时测试数据包分别将条件调到 0 和 1，验证原表结果保留、额外手套为零或一副、其他表不受影响。恢复 0.5 后重复抽取原表检查比例，并在游戏里验证驯服猫咪陪睡送礼。直接抽表只能验证 5% 这一层。
 - **回归**　覆盖四个本地 Carry On 版本 2.2.2.11、2.2.4.4、2.2.5.8、2.2.6.13，验证有无 Curios 时的客户端显示和独立服务端启动。沿用现有搬运规则测试，检查 `disableVanillaCarry`、配方和配置界面。专用服务端不加载模型、贴图或渲染事件类。

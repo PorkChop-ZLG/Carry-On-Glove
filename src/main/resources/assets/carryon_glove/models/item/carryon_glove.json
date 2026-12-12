@@ -2,5 +2,11 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "carryon_glove:item/carryon_glove"
-  }
+  },
+  "overrides": [
+    {
+      "predicate": { "carryon_glove:main_hand": 1 },
+      "model": "carryon_glove:item/carryon_glove_held"
+    }
+  ]
 }

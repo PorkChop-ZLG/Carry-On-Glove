@@ -1,0 +1,13 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": { "particle": "carryon_glove:item/carryon_glove" },
+  "base": {
+    "parent": "minecraft:item/generated",
+    "textures": { "layer0": "carryon_glove:item/carryon_glove" }
+  },
+  "perspectives": {
+    "thirdperson_lefthand": { "elements": [], "textures": { "particle": "carryon_glove:item/carryon_glove" } },
+    "thirdperson_righthand": { "elements": [], "textures": { "particle": "carryon_glove:item/carryon_glove" } }
+  }
+}
