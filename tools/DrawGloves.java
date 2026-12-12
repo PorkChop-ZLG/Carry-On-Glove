@@ -26,6 +26,19 @@ public class DrawGloves {
             ".......######..."
     };
 
+    private static final String RIM = "HLcLHLcLHLcLHLcL";
+    private static final String STITCHES = "bwbcbwbcbwbcbwbc";
+    private static final String[] LONG_CUFF = {
+            STITCHES,
+            RIM,
+            "BbbbBbbbBbbbBbbb",
+            "bcccbccbbBBbbccb",
+            "cLccLcbbbBbcbcLc",
+            "ccLcccbbcbbcbccb",
+            "cbccbcccbbBbbcbb",
+            "bbcbbbcbBbbbBbbb"
+    };
+
     private static int color(char pixel) {
         return switch (pixel) {
             case '.' -> 0;
@@ -60,8 +73,8 @@ public class DrawGloves {
             String side = edge[y].substring(0, width);
             row(image, u, 4 + y, hand[y] + side + palm[y] + side);
         }
-        row(image, u, 12, "HLcLHLcLHLcLHLcL".substring(0, 8 + width * 2));
-        row(image, u, 13, "bwbcbwbcbwbcbwbc".substring(0, 8 + width * 2));
+        row(image, u, 12, RIM.substring(0, 8 + width * 2));
+        row(image, u, 13, STITCHES.substring(0, 8 + width * 2));
     }
 
     private static void save(BufferedImage image, Path path) throws IOException {
@@ -82,6 +95,14 @@ public class DrawGloves {
         drawWearable(wearable, 0, 4);
         drawWearable(wearable, 16, 3);
         save(wearable, TEXTURES.resolve("entity/carryon_glove.png"));
+
+        // Fit the wide glove and leather cuff onto one vanilla-sized 4 x 12 x 4 arm.
+        BufferedImage hand = new BufferedImage(16, 16, BufferedImage.TYPE_INT_ARGB);
+        hand.setRGB(0, 0, 16, 8, wearable.getRGB(0, 0, 16, 8, null, 0, 16), 0, 16);
+        for (int y = 0; y < LONG_CUFF.length; y++) {
+            row(hand, 0, 8 + y, LONG_CUFF[y]);
+        }
+        save(hand, TEXTURES.resolve("item/gloved_hand.png"));
 
         BufferedImage preview = new BufferedImage(320, 320, BufferedImage.TYPE_INT_ARGB);
         for (int y = 0; y < 320; y++) {

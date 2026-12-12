@@ -1,7 +1,8 @@
 {
   "item.carryon_glove.carryon_glove": "CarryOn Glove",
-  "item.carryon_glove.carryon_glove.tooltip.held": "Hold in your main hand and right-click with your offhand empty.",
-  "item.carryon_glove.carryon_glove.tooltip.equipped": "In the Curios hands slot, sneak and right-click with empty hands.",
+  "item.carryon_glove.carryon_glove.tooltip.held": "Hold in your main hand and right-click with your offhand empty to carry entities and blocks.",
+  "item.carryon_glove.carryon_glove.tooltip.hands": "When equipped in the Hands slot:",
+  "item.carryon_glove.carryon_glove.tooltip.equipped": "Sneak and right-click with empty hands to carry entities and blocks",
   "carryon_glove.configuration.title": "CarryOn Glove Settings",
   "carryon_glove.configuration.section.carryon.glove.common.toml": "Common",
   "carryon_glove.configuration.section.carryon.glove.common.toml.title": "CarryOn Glove Common Settings",

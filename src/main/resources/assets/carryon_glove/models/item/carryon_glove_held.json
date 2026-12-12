@@ -7,6 +7,8 @@
     "textures": { "layer0": "carryon_glove:item/carryon_glove" }
   },
   "perspectives": {
+    "firstperson_lefthand": { "parent": "carryon_glove:item/gloved_hand" },
+    "firstperson_righthand": { "parent": "carryon_glove:item/gloved_hand" },
     "thirdperson_lefthand": { "elements": [], "textures": { "particle": "carryon_glove:item/carryon_glove" } },
     "thirdperson_righthand": { "elements": [], "textures": { "particle": "carryon_glove:item/carryon_glove" } }
   }

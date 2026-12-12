@@ -3,6 +3,7 @@ package com.zonlong.carryonglove.client;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.zonlong.carryonglove.CarryOnGlove;
+import com.zonlong.carryonglove.compat.CuriosCompat;
 import com.zonlong.carryonglove.registry.ModItems;
 import net.minecraft.client.model.PlayerModel;
 import net.minecraft.client.model.geom.ModelPart;
@@ -48,8 +49,12 @@ final class GloveLayer extends RenderLayer<AbstractClientPlayer, PlayerModel<Abs
     @Override
     public void render(PoseStack pose, MultiBufferSource buffers, int light, AbstractClientPlayer player,
                        float limbSwing, float limbAmount, float partialTick, float age, float yaw, float pitch) {
-        if (!player.getMainHandItem().is(ModItems.CARRYON_GLOVE.get()) || player.isInvisible()
-                || player.isSpectator() || CarryOnDataManager.getCarryData(player).isCarrying()) {
+        if (player.isInvisible() || player.isSpectator() || CarryOnDataManager.getCarryData(player).isCarrying()) {
+            return;
+        }
+        boolean showGloves = player.getMainHandItem().is(ModItems.CARRYON_GLOVE.get())
+                || (CarryOnGlove.CURIOS_LOADED && CuriosCompat.hasVisibleGlove(player));
+        if (!showGloves) {
             return;
         }
 

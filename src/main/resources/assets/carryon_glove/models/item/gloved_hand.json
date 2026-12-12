@@ -1,0 +1,27 @@
+{
+  "textures": {
+    "particle": "#leather",
+    "leather": "carryon_glove:item/gloved_hand"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [81.694, 60.22075, -132.07345],
+      "translation": [0.91074, -1.9315, -1.46671]
+    }
+  },
+  "elements": [
+    {
+      "name": "glove",
+      "from": [6, 2, 6],
+      "to": [10, 14, 10],
+      "faces": {
+        "west":  {"uv": [0, 4, 4, 16], "texture": "#leather"},
+        "north": {"uv": [4, 4, 8, 16], "texture": "#leather"},
+        "east":  {"uv": [8, 4, 12, 16], "texture": "#leather"},
+        "south": {"uv": [12, 4, 16, 16], "texture": "#leather"},
+        "up":    {"uv": [8, 0, 12, 4], "texture": "#leather"},
+        "down":  {"uv": [4, 0, 8, 4], "texture": "#leather"}
+      }
+    }
+  ]
+}
